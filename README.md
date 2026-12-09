@@ -1,15 +1,15 @@
 # Thaddeus 2.0
 
-A local-first personal assistant for Windows preview, under development.
+This is the development preview of the local-first Windows assistant. For the stable desktop release, [download Sir Thaddeus](https://github.com/raydeStar/sir-thaddeus/releases/latest).
 It provides conversation, saved work, scheduled actions, connected tools and
 inspectable, approval-bound plans. An isolated worker is optional for research
 tasks; the ordinary chat and schedule host runs locally.
 ASP.NET Core 10, React/TypeScript, SQLite, and ordinary Markdown. Original temporary
 pixel raven; no GPU, account key, or model download required for the scripted demo.
 
-![Chat and My page in the dark theme, scripted demo](docs/media/home.png)
+![Development preview with the scripted provider, dark theme](docs/media/home.png)
 
-![The same screen in the light theme](docs/media/home-light.png)
+![Development preview with the scripted provider, light theme](docs/media/home-light.png)
 
 **Preview, not production-ready or security-audited.** The source quickstart uses
 an explicitly simulated provider until you connect a model. The owner's current
